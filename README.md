@@ -31,7 +31,7 @@ The Stock Portfolio Tracker is a Python-based application that helps users calcu
 - File Operations
 
 ## Author
-Adigarla Tejaswani
+Tejaswani Adigarla
 
 ## Internship
 CodeAlpha Python Programming Internship
